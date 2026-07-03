@@ -105,7 +105,7 @@ Use the slicers and interactive visuals to filter by date range, market zone, cu
 
 ## 👤 Author
 
-Shubham Choubey
+Shivam Choubey
 
 ---
 
